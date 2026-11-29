@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blushé by Imane - Boutique Officielle</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-info">
+            <span><i class="fa-solid fa-truck"></i> Livraison gratuite partout au Maroc</span>
+            <span class="separator">|</span>
+            <span><i class="fa-solid fa-shield-halved"></i> Paiement à la livraison</span>
+        </div>
+        <div class="top-socials">
+            <span>Suivez-nous :</span>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <span class="script-logo">Blushé <i class="fa-regular fa-heart"></i></span>
+            <small>BY IMANE</small>
+        </div>
+
+        <nav class="nav-pills">
+            <a href="blush.html"><i class="fa-solid fa-house"></i> Accueil</a>
+            <a href="apropos.html"><i class="fa-solid fa-user"></i> À Propos de Nous</a>
+            <a href="blush.html" class="active"><i class="fa-solid fa-bag-shopping"></i> Commander</a>
+            <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contactez Nous</a>
+        </nav>
+
+        <div class="header-icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-user"></i>
+            <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="badge" id="cart-count">1</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="slogan">Une touche de couleur,<br>une dose de confiance <i class="fa-regular fa-heart"></i></p>
+            <a href="#commander" class="btn-pink">Découvrir nos produits <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="hero-badges">
+            <div class="glass-badge">
+                <i class="fa-regular fa-gem"></i>
+                <div><strong>Qualité</strong><br>Garantie</div>
+            </div>
+            <div class="glass-badge">
+                <i class="fa-solid fa-truck-fast"></i>
+                <div><strong>Livraison</strong><br>Gratuite au Maroc</div>
+            </div>
+            <div class="glass-badge">
+                <i class="fa-solid fa-lock"></i>
+                <div><strong>Paiement</strong><br>à la livraison</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Commander -->
+    <section class="commander-section" id="commander">
+        <div class="commander-container">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-bag-shopping"></i> Commander</h2>
+                <p>Remplissez vos informations pour finaliser votre commande <i class="fa-regular fa-heart"></i></p>
+            </div>
+
+            <form id="orderForm" class="order-grid">
+                <!-- Colonne Gauche : Formulaire -->
+                <div class="card form-card">
+                    <h3><span class="step-num">1</span> Informations de livraison</h3>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="prenom" placeholder="Prénom *" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fa-regular fa-user"></i>
+                            <input type="text" id="nom" placeholder="Nom *" required>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="telephone" placeholder="Téléphone *" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <input type="text" id="adresse" placeholder="Adresse *" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <i class="fa-solid fa-house-chimney"></i>
+                        <select id="ville" required>
+                            <option value="">Ville *</option>
+                            <option value="0">Casablanca</option>
+                            <option value="0">Rabat</option>
+                            <option value="0">Marrakech</option>
+                            <option value="0">Tanger</option>
+                            <option value="0">Fès</option>
+                            <option value="0">Agadir</option>
+                        </select>
+                    </div>
+
+                    <hr class="divider">
+
+                    <h3><span class="step-num">2</span> Mode de paiement</h3>
+                    <label class="payment-option">
+                        <input type="radio" name="paiement" checked>
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                        <div>
+                            <strong>Paiement à la livraison</strong>
+                            <p>Payez à la réception de votre commande</p>
+                        </div>
+                    </label>
+                </div>
+
+                <!-- Colonne Droite : Résumé -->
+                <div class="card summary-card">
+                    <h3><span class="step-num">3</span> Résumé de commande</h3>
+
+                    <div class="product-item">
+                        <img src="images/produit.jpeg" alt="Cheeky Blush">
+                        <div class="product-details">
+                            <h4>Cheeky Blush</h4>
+                            <span>129 DH</span>
+                        </div>
+                        <strong class="product-price">129 DH</strong>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="summary-line">
+                        <span><i class="fa-solid fa-truck"></i> Frais de livraison :</span>
+                        <span class="highlight-text" id="frais-livraison">Gratuite (0 DH)</span>
+                    </div>
+
+                    <div class="total-box">
+                        <span>Total estimé :</span>
+                        <span class="total-badge" id="total-estime">129 DH</span>
+                    </div>
+
+                    <button type="submit" class="btn-pink btn-submit">
+                        <i class="fa-regular fa-circle-check"></i> Confirmer ma commande <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <script>
+	document.addEventListener("DOMContentLoaded", function() {
+        document.querySelectorAll('a[href="apropos.html"]').forEach(function(link) {
+            link.addEventListener("click", function(e) {
+               e.preventDefault();
+               window.location.href = "apropos.html";
+        });
+    });
+
+    document.querySelectorAll('a[href="contact.html"]').forEach(function(link) {
+        link.addEventListener("click", function(e) {
+            e.preventDefault();
+            window.location.href = "contact.html";
+        });
+    });
+});
+</script>
+</body>
+</html>
